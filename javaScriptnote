@@ -1,0 +1,102 @@
+**what is javascript
+ -->javaScript is a highlevel programming language as will as scripting language 
+    which is use to make web pages dynamic
+
+**what is scriptying language:- the scriptying language means there will be no
+  complier,javascript code will be execute directly at runtime and it is used to perform automated task 
+  eg:- displaying popup notification on the browser
+
+-->it is used to add functionalites to the static web pages as will as interaction between user and UI
+-->it is one of the language which is understood the beowser
+   and browser natively understand HTML and CSS
+-->javascrit it is used to create server site logic after the introduction of node js
+
+-->we can learn the javascript on both side fronted nad backend
+-->fronted:- reactjs,angular, vuejs,nextjs
+--> backend:- node js, express js
+
+-->javascript is having the used eccosystem which include js libaries and fromwork
+
+                              **  History of javaScript **
+                                        
+               -->  javaScript was introduced in the year 1995
+               -->  javaScript is created within 10 days by Brendan Eich(CEO of brave browser)
+             Initailname ----> Mocha----> rename---> LiveScript---> final name ---> javaScript
+
+** what is Ecma
+--> Ecma stand for European Computer Manufacturers Association
+--> ecma is an organization which will provide technical standard( version , specification rules)
+**emaScript(Es)
+-->ES6 (2015) is the major update in javaScript history
+-->whatever the concept introduce in ES script knows as ES6
+-->in  the month of june ecma will realise new version of javascript
+
+** Features or Charactersties of javascript
+--> client side Scripting language
+--> Dynamic typed programming language
+--> weakly type programming language
+--> interpreted programming language
+--> single theaded programming language
+--> synchronous in nature(defoult behavior)
+--> Asynchronous in nature
+--> object-based programming language
+--> event driven 
+--> run or both side 
+--> client side validation
+
+**1.client side Scripting language:- client site ---> Browser && Scripting language:- No complier
+
+javascript is run on the browser (chrome.edge,firfox)
+Browser will download the js file to execute
+
+**2.Dynamic typed programming language:- 
+there is no need to mention the datatype
+the datatype will be assingend by the js engine of the runtime of js file
+
+**3.weakly type programming language:-
+A weakly typed language allows automatic conversion (type coercion) between different data types during operations.
+
+**4.interpreted programming language:-
+An interpreted language executes code line by line at runtime instead of being fully translated into machine code before execution.
+
+**5.single theaded programming language:-
+sinlge threaded programming language meand 1 task at a time
+single = 1
+thread = a piece of code(taks1 task2 task3)
+javaScript is the sinlge threaded programming language  becouse it is having only one call stack
+inside the call stack one task will be executed at a time
+
+**synchronous in nature:-
+-->by default javaScript  followed by synchronous feature 
+-->synchronous means the code will sequential manner
+-->one line one task at a time until and unless the execution the first line will not complate second line has to wait 
+
+Ex:- consloe.log("task started");
+     alert("task paused");
+     console.log("task ended");
+
+
+**Asynchronous in nature:- we can make javaScript Asynchronous by using by timing function 
+-->we can ferform multiple task at a time even without bloking the code 
+-->it is non blocking in nature 
+
+**object-based programming language:- 
+-->in javascript data will be stored in the form of object 
+  1.for memory allocation.
+  2. it also called as object based prototype.
+
+**event driven :-
+-->javaScript support multiple the of event such as mouseevent, formevent,  keywordevent ect.
+
+**run or both side :- 
+javascript will be executed client side as will as server side
+
+**client side validation:-
+javascript will validate the data  on the browser side itself before sending to the server form data ( if password and confirm password is not matching will display one error notification on the browser )
+javaScript will also run mac, linux, windows 
+
+
+
+
+
+
